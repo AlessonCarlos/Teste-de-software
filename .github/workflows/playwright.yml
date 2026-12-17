@@ -30,4 +30,4 @@ jobs:
     - name: Instalar o navegador
       run: npx playwright install --with-deps chromium
     - name: Rodar os testes
-      run: npx playwright testt --grep "@smoke|@regressao"
+      run: npx playwright test --grep "@smoke|@regressao"
